@@ -1,0 +1,6 @@
+Experiment No. 22.
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+Concept Used: 
+•	1D Array: Used to store a contiguous collection of student marks of the same data type (int or float), enabling traversal with a single loop to compute total, average, maximum, and minimum values.
+•	2D Array: Used to represent mathematical matrices in rows and columns (matrix[rows][cols]), utilizing nested for loops to perform element-wise addition (C[i][j] = A[i][j] + B[i][j]).
+•	Conditional Statements (if): Used inside loops to compare elements and track the highest and lowest marks.
