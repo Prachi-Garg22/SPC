@@ -1,0 +1,9 @@
+Experiment No. 23.
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+Concept Used: 
+•	1D Array (int arr[n]): Stores all integer elements in contiguous memory locations so each item can be accessed by its index (arr[0], arr[1], ..., arr[n - 1]).
+•	Input Traversal with a while Loop: Uses a loop counter (i = 0) with the condition i < n to read user input into arr[i] and increment i until all elements are stored.
+•	Nested while Loops for Pairwise Comparison:
+•	Outer while loop (i): Picks one element at a time starting from index 0 to n - 1 as the reference element (arr[i]).
+•	Inner while loop (j): Starts at j = i + 1 and scans only the remaining elements ahead of i so pairs aren't checked twice or against themselves.
+•	Conditional Checking & break Statement: Compares arr[i] == arr[j]; when a match is found, prints arr[i] as a duplicate and uses break to exit the inner loop immediately for that outer index i.
