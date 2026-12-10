@@ -1,0 +1,6 @@
+ Experiment No. 29.
+Aim: Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+Concept Used: 
+•	Structure (struct): A user-defined data type in C that groups variables of different data types under a single name.
+•	Array within Structure: Including an array as a member inside a structure (e.g., char name[50] to store the employee's name and float salary[3] to store 3 months' salary).
+•	 Array of Structure: Declaring an array of structure variables (e.g., struct Employee emp[5]) to store and manage records of multiple employees using loops.
