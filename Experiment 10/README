@@ -1,0 +1,5 @@
+Experiment No. 10.
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+Concept Used: 
+•	Else-If Ladder (if-else-if): Used to evaluate multiple mutually exclusive conditions sequentially.
+•	.Switch-Case Statement: Used as a control flow mechanism to execute specific blocks of code based on the value of a single variable (in this case, the calculated grade character).
