@@ -1,0 +1,5 @@
+Experiment No. 20.
+Aim:. Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers
+Concept Used: 
+•	User-Defined Functions: Creating custom functions to break down a complex program into smaller, modular, and reusable tasks.
+•	Modular Programming: Separating distinct tasks (factorial calculation, prime checking, and value swapping) into individual functions (calculateFactorial, checkPrime, and swapNumbers) to enhance code readability, maintenance, and structure.
