@@ -1,0 +1,8 @@
+ Experiment No. 21.
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used: 
+In C programming, storage classes define the scope (visibility), lifetime, default initial value, and memory location of variables:
+•	auto (Automatic): The default storage class for all local variables declared inside a function or block. They are stored in RAM, hold a garbage value if uninitialized, and are destroyed as soon as the block ends.
+•	static: Preserves the value of a variable even after it goes out of scope. Stored in the data segment of RAM, it initializes to 0 by default and persists throughout the entire execution of the program.
+•	register: Requests the compiler to store the variable in a CPU register instead of RAM for faster access (commonly used for loop counters). Its default value is garbage, and you cannot access its memory address using the & operator.
+•	extern (External): Used to declare a global variable that is defined elsewhere (either later in the same file or in another file). It tells the compiler that the variable exists globally without allocating new memory for it, and its default value is 0.
