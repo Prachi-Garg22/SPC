@@ -1,0 +1,6 @@
+Experiment No. 28.
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+Concept Used: 
+•	Structures (struct): Used to group the real and imaginary parts (float) of a complex number under a single user-defined data type 'Complex'.
+•	Dot Operator (.): Used to access and manipulate the structure members (real and imag) of structure variables.
+•	Complex Addition: Adds the real parts and imaginary parts of two complex numbers separately.
