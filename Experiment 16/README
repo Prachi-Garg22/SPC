@@ -1,0 +1,21 @@
+Aim: Write a program to print the following patterns: 
+a)
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * * *
+b)
+          *
+        * *
+      * * *
+    * * * *
+  * * * * *
+* * * * * *
+
+Concept Used: 
+•	Nested Loops: We use nested for loops where the outer loop controls the number of rows and the inner loop(s) handle the columns (printing spaces and asterisks).
+•	Pattern logic:
+ For pattern (a), row i prints i asterisks.
+ For pattern (b), row i prints (n - i) spaces followed by i asterisks, where n is the total number of rows.
