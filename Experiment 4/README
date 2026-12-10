@@ -1,0 +1,11 @@
+Experiment No. 4.
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used: 
+•	Variables and data types: char array for the name (string), int for age, and float for marks.
+•	printf(): prints formatted output on the screen.
+•	scanf(): reads input from the user. %d is used for int and %f for float.
+•	fgets(): reads a full name including spaces (scanf("%s") stops at the first space).
+•	Format specifiers: %s (string), %d (integer), %.2f (float with 2 decimal places).
+•	Escape sequences: \n for a new line and \t for a tab.
+•	Arithmetic operators: used to calculate total and percentage.
