@@ -1,0 +1,6 @@
+Experiment No. 24.
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+Concept Used: 
+•	2D Arrays (Multi-Dimensional Arrays): Used to store and represent the matrices in rows and columns.
+•	 Conditional Statements (if-else): Used to check the validity of matrix multiplication (number of columns in the first matrix must equal the number of rows in the second matrix).
+•	Nested for Loops: Three nested loops are used to iterate through rows and columns to multiply corresponding elements and calculate the sum for each cell of the resultant matrix.
