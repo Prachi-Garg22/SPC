@@ -1,0 +1,15 @@
+Experiment No. 1.
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first “Hello, World!” program. Understand program structure, preprocessors, and compilation flow. 
+Concept Used: 
+•	Compiler (GCC): The GNU Compiler Collection translates C source code (.c) into machine-executable code. Compilation passes through four stages: preprocessing, compilation, assembly, and linking.
+•	IDE (Code::Blocks): An Integrated Development Environment that combines a code editor, compiler, and debugger in one tool, so you can write, build, and run programs easily.
+•	#include <stdio.h>: A preprocessor directive that includes the Standard Input/Output header file, which declares printf().
+•	int main(): The entry point of every C program, where execution begins.
+•	printf(): A library function that prints formatted output to the screen.
+•	\n: The newline escape sequence, which moves the cursor to the next line.
+•	return 0;: Returns 0 to the operating system, indicating successful execution.
+Procedure:
+Installing the compiler and IDE:-
+•	Download the Code::Blocks setup file (the version that includes the GCC compiler) from the official website, codeblocks.org.
+•	Run the installer, click Next, accept the license agreement, select the full installation, and click Install.
+•	Launch Code::Blocks. When it detects the compiler, select GNU GCC Compiler and click “Set as default”.
