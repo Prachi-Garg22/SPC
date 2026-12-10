@@ -1,0 +1,9 @@
+Experiment No. 3.
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used: 
+•	Preprocessor directives: Lines starting with # that are processed before compilation (no semicolon at the end).
+•	#include <stdio.h>: Adds the standard input/output library so printf() and scanf() can be used.
+•	#define: Creates a constant or macro. The preprocessor replaces its name with its value before compilation, e.g. #define PI 3.14159 or #define SQUARE(x) ((x)*(x)).
+•	Conditional directives and #undef: #ifdef, #ifndef and #endif include code only if a macro is defined; #undef removes a macro.
+•	Comments: // (single-line) and /* */ (multi-line) are ignored by the compiler, so they do not affect the output.
