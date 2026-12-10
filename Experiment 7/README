@@ -1,0 +1,9 @@
+ Experiment No. 7.
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+Concept Used: 
+•	Arithmetic Operators: (+, -, *, /, %) for basic math.
+•	Relational Operators: (==, !=, >, <, >=, <=) to compare two values (returns 1 for true, 0 for false).
+•	Logical Operators: (&&, ||, !) to combine conditional statements.
+•	Assignment Operators: (=, +=, -=, *=, /=) to assign or update values.
+•	Increment/Decrement Operators: (++, --) to increase or decrease a value by 1.
+•	Bitwise Operators: (&, |, ^, ~, <<, >>) to perform operations at the bit level.
