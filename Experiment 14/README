@@ -1,0 +1,5 @@
+Experiment No. 14.
+Aim: Implement a program to generate the Fibonacci series.
+Concept Used: 
+•	A Fibonacci series is a sequence where each number is the sum of the two preceding ones, usually starting with 0 and 1.
+•	A  for loop is used to iterate up to n terms, updating and printing the current term while shifting the values of the previous two terms for the next iteration.
