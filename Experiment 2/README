@@ -1,0 +1,9 @@
+Aim: Write a simple C program to print “Hello, C!” on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Concept Used: 
+•	#include <stdio.h> adds the library that provides printf().
+•	main() is the starting point of every C program.
+•	printf() prints output on the screen.
+•	\n moves the cursor to a new line.
+•	Comments (// and /* */) are ignored by the compiler and make code readable.
+•	Every statement ends with a semicolon ;
+•	Curly braces { } mark the beginning and end of a block or function body.
