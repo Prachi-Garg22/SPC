@@ -1,0 +1,11 @@
+Experiment No. 30.
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+Concept Used: 
+1. Strings in C: A string is a 1-D character array terminated by a null character ('\0').
+2. <string.h> Header File: Used to access built-in string manipulation functions:
+   - strlen(str): Returns the total number of characters in a string (excluding '\0').
+   - strcpy(dest, src): Copies the source string into the destination string.
+   - strcat(dest, src): Appends (joins) the source string to the end of the destination string.
+   - strcmp(str1, str2): Compares two strings alphabetically; returns 0 if both are identical.
+   - strrev(str): Reverses the given string.
+3. switch-case & do-while Loop: Used to create a menu-driven structure that repeatedly executes operations based on user choice until the exit option is selected.
