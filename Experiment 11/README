@@ -1,0 +1,6 @@
+Experiment No. 11.
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+Concept Used: 
+•	A while loop repeatedly executes a block of code as long as a specified condition remains true.
+•	We initialize a counter variable (e.g., i = 1) and a variable to store the sum (e.g., sum = 0).
+•	In each iteration, we add the current value of i to sum and then increment i by 1 until it exceeds n.
