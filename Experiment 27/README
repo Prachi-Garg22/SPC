@@ -1,0 +1,6 @@
+Experiment No. 27.
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+Concept Used: 
+•	Structures (struct): Used to group different data types (int feet and float inch) into a single user-defined data type named 'Distance'.
+•	Structure Variables & Dot Operator (.): Used to declare variables of the structure type and access their individual members.
+•	 Unit Conversion Logic: Since 1 foot = 12 inches, a while loop/conditional check is used to convert every 12 inches into 1 foot and keep the remaining value in inches.
