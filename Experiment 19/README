@@ -1,0 +1,4 @@
+Experiment No. 19.
+Aim: Write program to Display Prime Numbers Between Intervals Using Function.
+Concept Used: 
+Modular programming using user-defined functions. A separate function checks if a number is prime, which is then called inside a main() loop iterating through the given intervals.
