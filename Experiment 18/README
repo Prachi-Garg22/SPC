@@ -1,0 +1,6 @@
+Experiment No. 18.
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+Concept Used: 
+•	Menu-Driven Control (do-while & switch-case): Keeps the program running and routes user choices to the correct block of code.
+•	Sequence & Logic (Fibonacci & Sum): Uses loops and conditionals (if, modulo operator %) to generate the Fibonacci sequence and accumulate even numbers up to $N$.
+•	Jump Statements (break, continue, goto): Controls loop execution by exiting early (break), skipping iterations (continue), or jumping directly to a label (goto).
