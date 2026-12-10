@@ -1,0 +1,7 @@
+Experiment No. 13.
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+Concept Used: 
+•	Modulus Operator (%): Used to extract the last digit of the number by taking the remainder when divided by 10.
+•	Digit Counter (count++): Tracks and increments the total number of digits processed during each iteration of the loop.
+•	Number Reversal (reverse = reverse * 10 + digit): Shifts the current reversed number to the left by multiplying by 10 and adds the newly extracted digit to build the reverse.
+•	Integer Division (num / 10): Removes the last digit from the number after it has been processed, allowing the `while` loop to continue until the number becomes 0.
