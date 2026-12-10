@@ -1,0 +1,6 @@
+Experiment No. 25.
+Aim: Use array concept to find transpose of a Matrix
+Concept Used: 
+•	Two-Dimensional (2D) Array: Used to represent matrices in rows and columns (a[10][10] for the original matrix and t[10][10] for the transposed matrix).
+•	 Nested for Loops: Used to traverse each row and column of the matrix for taking input, computing the transpose, and displaying the matrices.
+•	Matrix Transpose Logic: Interchanging rows and columns by assigning each element at row i and column j of the original matrix to row j and column i of the transpose matrix (t[j][i] = a[i][j]).
