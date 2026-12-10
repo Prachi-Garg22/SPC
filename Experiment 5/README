@@ -1,0 +1,7 @@
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+Concept Used: 
+•	Data Types: int (whole numbers), float (decimals), and char (single characters) store different kinds of values.
+•	Constants: Fixed values (const or #define) that cannot be modified during execution.
+•	Scope:
+            Global variables are declared outside main and can be accessed anywhere.
+            Local variables are declared inside main and are only accessible within it.
