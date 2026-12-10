@@ -1,0 +1,7 @@
+Experiment No. 15.
+Aim: Write the following programs using switch case statement: 
+(i)	To check that an input alphabet is vowel or consonant
+(ii)	 To check whether a number is positive, negative or zero.
+Concept Used: 
+•	Multiple Case Labels: Fall-through behavior in switch-case is used by stacking multiple case statements for vowels (both lowercase and uppercase) to execute the same block of code.
+•	Nested Switch Case: A switch statement is nested inside the case 0 block to further evaluate whether a non-positive number is negative or zero.
